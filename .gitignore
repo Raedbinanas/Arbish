@@ -6,3 +6,5 @@ coverage/
 *.log
 .env*
 !.env.example
+.arbish-admin.json
+.arbish-reports.json

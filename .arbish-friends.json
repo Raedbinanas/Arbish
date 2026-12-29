@@ -1,0 +1,12 @@
+{
+  "friendships": {},
+  "requests": [],
+  "allowInvitesByClient": {
+    "03850112-e5d8-4e2b-86d2-675f480fc738": true,
+    "testclient1234": true
+  },
+  "knownNames": {
+    "03850112-e5d8-4e2b-86d2-675f480fc738": "Raed020160",
+    "testclient1234": "Tester"
+  }
+}

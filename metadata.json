@@ -1,6 +1,6 @@
 {
-  "name": "Arbish Bites 3D",
-  "description": "Work a full 3D restaurant shift at Arbish Bites—take orders, grill smash burgers, fry crispy bites, pour drinks, and serve late-night customers.",
-  "requestFramePermissions": [],
+  "name": "My Shift at Arbish Bites",
+  "description": "Play My Shift at Arbish Bites online — run a 3D Makkah smash burger restaurant shift, grill patties, fry crispy bites, pour drinks, and serve guests.",
+  "requestFramePermissions": ["microphone"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
